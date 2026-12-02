@@ -13583,6 +13583,16 @@
       "change_day_pct": 0.3651,
       "aum_mfcfa": 1669.8,
       "n_prices": 6
+    },
+    {
+      "time": "12:43",
+      "vl": 66791.0,
+      "nav_indice": 1156.1197,
+      "perf_since_launch": -33.2091,
+      "change_1d_pct": 2.6467,
+      "change_day_pct": 0.3651,
+      "aum_mfcfa": 1669.8,
+      "n_prices": 6
     }
   ]
 }
