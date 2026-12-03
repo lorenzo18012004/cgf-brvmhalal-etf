@@ -380,6 +380,82 @@
           "gap_contrib_pct": 0.0
         }
       }
+    },
+    {
+      "time": "12:24",
+      "nav_indice": 1167.4522,
+      "halal_index": 1201.8129,
+      "vl_par_part": 67446.0,
+      "vl_live_fcfa": 67446.0,
+      "perf_since_launch": -32.5544,
+      "change_1d_pct": 0.0668,
+      "change_day_pct": 0.2486,
+      "aum_mfcfa": 1686.1,
+      "n_prices": 6,
+      "prices_by_ticker": {
+        "SNTS": 4095.0,
+        "ORAC": 19000.0,
+        "CIEC": 4500.0,
+        "SOGC": 7230.0,
+        "TTLC": 2940.0,
+        "SPHC": 7700.0
+      },
+      "ticker_contributions": {
+        "SNTS": {
+          "w_pct": 7.1294,
+          "w_brvm30_pct": 7.1294,
+          "prix_prev": 3945.0,
+          "prix_now": 4095.0,
+          "ret_pct": 3.802,
+          "contrib_pct": 0.2711,
+          "gap_contrib_pct": 0.0
+        },
+        "ORAC": {
+          "w_pct": 40.6934,
+          "w_brvm30_pct": 40.6934,
+          "prix_prev": 18900.0,
+          "prix_now": 19000.0,
+          "ret_pct": 0.529,
+          "contrib_pct": 0.2153,
+          "gap_contrib_pct": 0.0
+        },
+        "CIEC": {
+          "w_pct": 14.7984,
+          "w_brvm30_pct": 14.7984,
+          "prix_prev": 4595.0,
+          "prix_now": 4500.0,
+          "ret_pct": -2.067,
+          "contrib_pct": -0.306,
+          "gap_contrib_pct": 0.0
+        },
+        "SOGC": {
+          "w_pct": 14.1261,
+          "w_brvm30_pct": 14.1261,
+          "prix_prev": 7230.0,
+          "prix_now": 7230.0,
+          "ret_pct": 0.0,
+          "contrib_pct": 0.0,
+          "gap_contrib_pct": 0.0
+        },
+        "TTLC": {
+          "w_pct": 13.1097,
+          "w_brvm30_pct": 13.1097,
+          "prix_prev": 2945.0,
+          "prix_now": 2940.0,
+          "ret_pct": -0.17,
+          "contrib_pct": -0.0223,
+          "gap_contrib_pct": 0.0
+        },
+        "SPHC": {
+          "w_pct": 10.143,
+          "w_brvm30_pct": 10.143,
+          "prix_prev": 7770.0,
+          "prix_now": 7700.0,
+          "ret_pct": -0.901,
+          "contrib_pct": -0.0914,
+          "gap_contrib_pct": 0.0
+        }
+      }
     }
   ],
   "open_nav": 1164.5574
