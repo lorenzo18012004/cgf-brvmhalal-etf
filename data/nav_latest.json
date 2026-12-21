@@ -1,21 +1,21 @@
 {
-  "calc_date": "2026-12-18",
+  "calc_date": "2026-12-21",
   "launched": true,
-  "nav_indice": 1157.8123,
-  "vl_par_part_fcfa": 66889.0,
-  "aum_mfcfa": 1672.2,
-  "perf_since_launch": -33.1114,
-  "change_day_pct": -1.2854,
+  "nav_indice": 1153.1618,
+  "vl_par_part_fcfa": 66620.0,
+  "aum_mfcfa": 1665.5,
+  "perf_since_launch": -33.38,
+  "change_day_pct": -0.3993,
   "n_parts": 25000,
   "par_fcfa": 100000,
   "source": "cloud_fallback_sika",
   "basket": [
     {
       "ticker": "SNTS",
-      "poids_pct": 7.2823,
-      "dernier_prix": 4000.0,
-      "last_price_date": "2026-12-18",
-      "pv_mfcfa": 121.8,
+      "poids_pct": 7.2932,
+      "dernier_prix": 3990.0,
+      "last_price_date": "2026-12-21",
+      "pv_mfcfa": 121.5,
       "prix_stale": false,
       "w_brvm30": 0.383721,
       "adv_mfcfa": null,
@@ -23,10 +23,10 @@
     },
     {
       "ticker": "ORAC",
-      "poids_pct": 42.9471,
-      "dernier_prix": 19800.0,
-      "last_price_date": "2026-12-18",
-      "pv_mfcfa": 718.2,
+      "poids_pct": 42.9015,
+      "dernier_prix": 19700.0,
+      "last_price_date": "2026-12-21",
+      "pv_mfcfa": 714.5,
       "prix_stale": false,
       "w_brvm30": 0.235155,
       "adv_mfcfa": null,
@@ -34,9 +34,9 @@
     },
     {
       "ticker": "CIEC",
-      "poids_pct": 12.9777,
+      "poids_pct": 13.0297,
       "dernier_prix": 4000.0,
-      "last_price_date": "2026-12-18",
+      "last_price_date": "2026-12-21",
       "pv_mfcfa": 217.0,
       "prix_stale": false,
       "w_brvm30": 0.117027,
@@ -45,10 +45,10 @@
     },
     {
       "ticker": "SOGC",
-      "poids_pct": 14.9591,
-      "dernier_prix": 7600.0,
-      "last_price_date": "2026-12-18",
-      "pv_mfcfa": 250.1,
+      "poids_pct": 14.9203,
+      "dernier_prix": 7550.0,
+      "last_price_date": "2026-12-21",
+      "pv_mfcfa": 248.5,
       "prix_stale": false,
       "w_brvm30": 0.10821,
       "adv_mfcfa": null,
@@ -56,9 +56,9 @@
     },
     {
       "ticker": "TTLC",
-      "poids_pct": 11.8391,
+      "poids_pct": 11.8866,
       "dernier_prix": 2640.0,
-      "last_price_date": "2026-12-18",
+      "last_price_date": "2026-12-21",
       "pv_mfcfa": 198.0,
       "prix_stale": false,
       "w_brvm30": 0.08988,
@@ -67,10 +67,10 @@
     },
     {
       "ticker": "SPHC",
-      "poids_pct": 9.9947,
-      "dernier_prix": 7600.0,
-      "last_price_date": "2026-12-18",
-      "pv_mfcfa": 167.1,
+      "poids_pct": 9.9687,
+      "dernier_prix": 7550.0,
+      "last_price_date": "2026-12-21",
+      "pv_mfcfa": 166.0,
       "prix_stale": false,
       "w_brvm30": 0.066007,
       "adv_mfcfa": null,
@@ -2453,6 +2453,10 @@
     [
       "2026-12-18",
       66889.0
+    ],
+    [
+      "2026-12-21",
+      66620.0
     ]
   ],
   "nav_series": [
@@ -6157,6 +6161,6 @@
   "vol_ann_pct": 11.2,
   "max_drawdown_pct": 10.42,
   "rebal_date": "2026-07-29",
-  "nav_indice_reference": 1192.174,
+  "nav_indice_reference": 1187.4139,
   "n_live_prices": 6
 }
