@@ -1,11 +1,11 @@
 {
-  "calc_date": "2026-12-24",
+  "calc_date": "2026-12-25",
   "launched": true,
-  "nav_indice": 1193.8633,
-  "vl_par_part_fcfa": 68971.0,
-  "aum_mfcfa": 1724.3,
-  "perf_since_launch": -31.0286,
-  "change_day_pct": 1.5473,
+  "nav_indice": 1193.836,
+  "vl_par_part_fcfa": 68970.0,
+  "aum_mfcfa": 1724.2,
+  "perf_since_launch": -31.0302,
+  "change_day_pct": 0.0001,
   "n_parts": 25000,
   "par_fcfa": 100000,
   "source": "cloud_fallback_sika",
@@ -14,7 +14,7 @@
       "ticker": "SNTS",
       "poids_pct": 7.0618,
       "dernier_prix": 4000.0,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 121.8,
       "prix_stale": false,
       "w_brvm30": 0.383721,
@@ -25,8 +25,8 @@
       "ticker": "ORAC",
       "poids_pct": 42.067,
       "dernier_prix": 20000.0,
-      "last_price_date": "2026-12-24",
-      "pv_mfcfa": 725.4,
+      "last_price_date": "2026-12-25",
+      "pv_mfcfa": 725.3,
       "prix_stale": false,
       "w_brvm30": 0.235155,
       "adv_mfcfa": null,
@@ -36,7 +36,7 @@
       "ticker": "CIEC",
       "poids_pct": 13.1666,
       "dernier_prix": 4185.0,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 227.0,
       "prix_stale": false,
       "w_brvm30": 0.117027,
@@ -47,7 +47,7 @@
       "ticker": "SOGC",
       "poids_pct": 15.2695,
       "dernier_prix": 8000.0,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 263.3,
       "prix_stale": false,
       "w_brvm30": 0.10821,
@@ -58,7 +58,7 @@
       "ticker": "TTLC",
       "poids_pct": 12.807,
       "dernier_prix": 2945.0,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 220.8,
       "prix_stale": false,
       "w_brvm30": 0.08988,
@@ -69,7 +69,7 @@
       "ticker": "SPHC",
       "poids_pct": 9.6282,
       "dernier_prix": 7550.0,
-      "last_price_date": "2026-12-24",
+      "last_price_date": "2026-12-25",
       "pv_mfcfa": 166.0,
       "prix_stale": false,
       "w_brvm30": 0.066007,
@@ -2469,6 +2469,10 @@
     [
       "2026-12-24",
       68971.0
+    ],
+    [
+      "2026-12-25",
+      68970.0
     ]
   ],
   "nav_series": [
@@ -6173,6 +6177,6 @@
   "vol_ann_pct": 11.2,
   "max_drawdown_pct": 10.42,
   "rebal_date": "2026-07-29",
-  "nav_indice_reference": 1229.4126,
+  "nav_indice_reference": 1229.4138,
   "n_live_prices": 6
 }
